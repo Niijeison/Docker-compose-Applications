@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  auditum:
+    image: auditumio/auditum:main 
+    container_name: auditum
+    volumes:
+      - ./config:/config
+      - /etc:/host/etc:ro
+      - /var/www:/host/var/www:ro
+    command: server --config /config/config.yaml
+

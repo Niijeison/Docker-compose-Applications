@@ -1,0 +1,11 @@
+audit:
+  interval: 30s
+  paths:
+    - /host/etc
+    - /host/var/www
+
+storage:
+  type: memory
+
+log:
+  level: info
